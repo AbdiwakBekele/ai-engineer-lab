@@ -7,7 +7,9 @@ authors = [
     { name = "Abdiwak Bekele", email = "abdiwakbek3226@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "ollama>=0.6.5",
+]
 
 [project.scripts]
 ai-engineer-lab = "ai_engineer_lab:main"
