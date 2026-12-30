@@ -30,7 +30,10 @@ def extract(message: str) -> Enquiry:
 Reference clock: 2027-01-02 09:00 Africa/Nairobi.
 Services are cleaning and examination. Use null for unknown/unsupported facts.
 List missing service or preferred_date. Ask a short follow-up when needed.
-Do not invent availability, prices, or a booking.
+You cannot see the calendar. In draft_reply, never say a time is available or
+unavailable: only restate what the customer asked for and say staff will confirm.
+Do not ask for a time of day: staff will offer the free times.
+Do not invent prices or a booking.
 Return only JSON matching this schema: """ + json.dumps(schema)
     # Send the rules and the message to the local Ollama model.
     result = Client(
